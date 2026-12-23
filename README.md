@@ -1,6 +1,10 @@
 # 🔥 Forest-Fire-Analysis
 
-# 🌳 Amazon Forest Fire Analysis Using Python
+<p align="center">
+  <img src="project-banner.png"
+       alt="Amazon Forest Fire Analysis"
+       width="100%">
+</p>
 
 ## 📌 Project Overview
 
