@@ -1,7 +1,7 @@
 # 🔥 Forest-Fire-Analysis
 
 <p align="center">
-  <img src="project-banner.png"
+  <img src="amazonn forest.png"
        alt="Forest fire analysis"
        width="100%">
 </p>
