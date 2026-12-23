@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="project-banner.png"
-       alt="Forest_fire_analysis"
+       alt="Forest fire analysis"
        width="100%">
 </p>
 
