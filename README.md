@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="project-banner.png"
-       alt="Amazon Forest Fire Analysis"
+       alt="Forest-Fire-Analysis"
        width="100%">
 </p>
 
